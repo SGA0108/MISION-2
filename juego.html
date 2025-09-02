@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Juego - soLuna</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <button id="menu-btn">☰ Menú</button>
+  <nav id="sideMenu" class="side-menu">
+    <button id="close-btn" class="close-btn">&times;</button>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="velas.html">Velas</a></li>
+      <li><a href="jabones.html">Jabones</a></li>
+      <li><a href="yeso.html">Artículos en Yeso</a></li>
+      <li><a href="calculadora.html">🧮 Calculadora</a></li>
+      <li><a href="config.html">🎨 Configurar Estilo</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="logo-row">
+      <img src="LOGO NUEVO.png" class="logo" alt="soLuna"/>
+    </div>
+    <h2>🎮 Atrapa el Producto</h2>
+  </header>
+
+  <main>
+    <div class="game-wrap">
+      <div class="game-bar">
+        <button class="btn" id="startGame">Iniciar</button>
+        <button class="btn secondary" id="stopGame" disabled>Detener</button>
+        <span class="info-chip">⏱️ Tiempo: <b id="time">30</b>s</span>
+        <span class="info-chip">⭐ Puntos: <b id="score">0</b></span>
+      </div>
+
+      <div id="board" class="board">
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+        <div class="hole"><div class="product"><img alt="producto"></div></div>
+      </div>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2025 soLuna</p></footer>
+
+  <script src="script.js"></script>
+  <script>bindGame();</script>
+</body>
+</html>

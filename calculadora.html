@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora Científica - soLuna</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <button id="menu-btn">☰ Menú</button>
+  <nav id="sideMenu" class="side-menu">
+    <button id="close-btn" class="close-btn">&times;</button>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="velas.html">Velas</a></li>
+      <li><a href="jabones.html">Jabones</a></li>
+      <li><a href="yeso.html">Artículos en Yeso</a></li>
+      <li><a href="juego.html">🎮 Juego</a></li>
+      <li><a href="config.html">🎨 Configurar Estilo</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="logo-row">
+      <img src="LOGO NUEVO.png" class="logo" alt="soLuna"/>
+    </div>
+    <h2 class="calc-title">🧮 Calculadora Científica</h2>
+  </header>
+
+  <main>
+    <div class="calc-wrap">
+      <input id="display" class="calc-display" type="text" placeholder="0" readonly />
+      <div class="calc-meta">
+        <span>Modo ángulo:</span>
+        <label class="toggle">
+          <input type="radio" name="ang" id="raddeg" value="rad" checked> Rad
+        </label>
+        <label class="toggle">
+          <input type="radio" name="ang" value="deg"> Deg
+        </label>
+      </div>
+
+      <div class="calc-grid">
+        <button class="calc-btn clear" id="clear">AC</button>
+        <button class="calc-btn op" id="del">DEL</button>
+        <button class="calc-btn op" data-insert="(">(</button>
+        <button class="calc-btn op" data-insert=")">)</button>
+        <button class="calc-btn op" data-insert="/">÷</button>
+
+        <button class="calc-btn fn" data-insert="sin">sin</button>
+        <button class="calc-btn fn" data-insert="cos">cos</button>
+        <button class="calc-btn fn" data-insert="tan">tan</button>
+        <button class="calc-btn fn" data-insert="Math.sqrt">√</button>
+        <button class="calc-btn op" data-insert="*">×</button>
+
+        <button class="calc-btn fn" data-insert="ln">ln</button>
+        <button class="calc-btn fn" data-insert="log">log</button>
+        <button class="calc-btn fn" data-insert="^">x^y</button>
+        <button class="calc-btn op" data-insert="-">−</button>
+        <button class="calc-btn op" data-insert="+">+</button>
+
+        <button class="calc-btn" data-insert="7">7</button>
+        <button class="calc-btn" data-insert="8">8</button>
+        <button class="calc-btn" data-insert="9">9</button>
+        <button class="calc-btn" data-insert="π">π</button>
+        <button class="calc-btn" data-insert="e">e</button>
+
+        <button class="calc-btn" data-insert="4">4</button>
+        <button class="calc-btn" data-insert="5">5</button>
+        <button class="calc-btn" data-insert="6">6</button>
+        <button class="calc-btn" data-insert=".">.</button>
+        <button class="calc-btn" id="sign">±</button>
+
+        <button class="calc-btn" data-insert="1">1</button>
+        <button class="calc-btn" data-insert="2">2</button>
+        <button class="calc-btn" data-insert="3">3</button>
+        <button class="calc-btn" data-insert="0" style="grid-column: span 2;">0</button>
+        <button class="calc-btn eq" id="eq">=</button>
+      </div>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2025 soLuna</p></footer>
+
+  <script src="script.js"></script>
+  <script>bindCalculator();</script>
+</body>
+</html>

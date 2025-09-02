@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cambiar Estilos - soLuna</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    main {
+      padding: 20px;
+    }
+    button {
+      margin: 5px;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .color-btn {
+      background: #f8c471;
+    }
+  </style>
+</head>
+<body id="colorfondo">
+
+  <header>
+    <h1 id="titulo">Bienvenido a soLuna</h1>
+  </header>
+
+  <main>
+    <p id="para">Este es un párrafo de prueba para cambiar color, fondo y estilos.</p>
+    <h2 id="nombre">Texto editable</h2>
+
+    <h3>🎨 Cambiar color del texto</h3>
+    <button onclick="cambiarcolor('red')" class="color-btn">Rojo</button>
+    <button onclick="cambiarcolor('blue')" class="color-btn">Azul</button>
+    <button onclick="cambiarcolor('green')" class="color-btn">Verde</button>
+
+    <h3>🌈 Cambiar color de fondo de la página</h3>
+    <button onclick="fondo('lightyellow')" class="color-btn">Amarillo</button>
+    <button onclick="fondo('lightblue')" class="color-btn">Azul</button>
+    <button onclick="fondo('lightgreen')" class="color-btn">Verde</button>
+
+    <h3>📝 Cambiar título</h3>
+    <button onclick="colortitulo('orange')" class="color-btn">Fondo Naranja</button>
+    <button onclick="colortitulofondo('purple')" class="color-btn">Letra Morada</button>
+    <button onclick="estilo('brown')" class="color-btn">Grande y Marrón</button>
+
+    <h3>✨ Cambiar estilo de nombre</h3>
+    <button onclick="cambiarfondoletra('pink')" class="color-btn">Fondo Rosa</button>
+    <button onclick="cambiarfondoletra('lightgray')" class="color-btn">Fondo Gris</button>
+  </main>
+
+  <a href="index.html" class="back-btn">⬅ Volver al inicio</a>
+
+  <footer>
+    <p>&copy; 2025 soLuna</p>
+  </footer>
+
+  <script>
+    function cambiarcolor(color) {
+      var elem = document.getElementById("para");
+      elem.style.color = color;
+    }
+
+    function fondo(color) {
+      var elemento = document.getElementById("colorfondo");
+      elemento.style.backgroundColor = color;
+    }
+
+    function colortitulo(color) {
+      var elemento = document.getElementById("titulo");
+      elemento.style.backgroundColor = color;
+    }
+
+    function colortitulofondo(color) {
+      var elem = document.getElementById("titulo");
+      elem.style.color = color;
+    }
+
+    function estilo(color) {
+      var elem = document.getElementById("titulo");
+      elem.style.fontSize = "50px";
+      elem.style.color = color;
+    }
+
+    function cambiarfondoletra(color) {
+      var elem = document.getElementById("nombre");
+      elem.style.fontSize = "50px";
+      elem.style.fontFamily = "Lucida Handwriting";
+      elem.style.backgroundColor = color;
+    }
+  </script>
+
+</body>
+</html>
+

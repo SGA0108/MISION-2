@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Configurar Estilo - soLuna</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <button id="menu-btn">☰ Menú</button>
+  <nav id="sideMenu" class="side-menu">
+    <button id="close-btn" class="close-btn">&times;</button>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="velas.html">Velas</a></li>
+      <li><a href="jabones.html">Jabones</a></li>
+      <li><a href="yeso.html">Artículos en Yeso</a></li>
+      <li><a href="juego.html">🎮 Juego</a></li>
+      <li><a href="calculadora.html">🧮 Calculadora</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <div class="logo-row">
+      <img src="LOGO NUEVO.png" class="logo" alt="soLuna"/>
+    </div>
+    <h2>🎨 Configurar Estilo</h2>
+    <p>Los cambios se guardan y se aplican a todas las páginas.</p>
+  </header>
+
+  <main>
+    <div class="config-grid">
+      <div class="config-card">
+        <label for="colorBrand">Color principal (brand)</label>
+        <input type="color" id="colorBrand" value="#f8c471">
+      </div>
+
+      <div class="config-card">
+        <label for="colorAccent">Color acento (botones)</label>
+        <input type="color" id="colorAccent" value="#d30094">
+      </div>
+
+      <div class="config-card">
+        <label for="colorBg">Color de fondo</label>
+        <input type="color" id="colorBg" value="#fffaf2">
+      </div>
+
+      <div class="config-card">
+        <label for="fontSel">Tipografía</label>
+        <select id="fontSel">
+          <option value='"Poppins", Arial, sans-serif'>Poppins</option>
+          <option value='Arial, sans-serif'>Arial</option>
+          <option value='"Times New Roman", serif'>Times New Roman</option>
+          <option value='"Courier New", monospace'>Courier New</option>
+          <option value='"Comic Sans MS", cursive'>Comic Sans</option>
+        </select>
+      </div>
+
+      <div class="config-card" style="grid-column: span 2;">
+        <label for="baseSize">Tamaño base del texto: <b id="sizeVal">16px</b></label>
+        <input type="range" id="baseSize" min="12" max="22" value="16">
+        <div class="preview" id="previewText">Vista previa de texto – soLuna</div>
+      </div>
+
+      <div style="grid-column: span 2; text-align:center;">
+        <button class="btn ghost" id="resetTheme">Restablecer valores</button>
+      </div>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2025 soLuna</p></footer>
+
+  <script src="script.js"></script>
+  <script>bindConfigPage();</script>
+</body>
+</html>
